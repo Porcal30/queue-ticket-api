@@ -1,0 +1,7 @@
+{
+  "id": 999,
+  "itemName": "Mouse",
+  "category": "Electronics",
+  "quantity": 2,
+  "condition": "new"
+}
